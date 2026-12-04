@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "curatedAt": "2026-09-15",
-  "lastCheckedAt": "2026-12-03T07:32:13.324614+00:00",
-  "lastSuccessfulCheckAt": "2026-12-03T07:32:13.324614+00:00",
+  "lastCheckedAt": "2026-12-04T07:58:22.362383+00:00",
+  "lastSuccessfulCheckAt": "2026-12-04T07:58:22.362383+00:00",
   "feedStatus": [
     {
       "sourceId": "variety",
       "publisher": "Variety",
       "url": "https://variety.com/tag/inde-navarrette/feed/",
-      "checkedAt": "2026-12-03T07:32:13.324614+00:00",
+      "checkedAt": "2026-12-04T07:58:22.362383+00:00",
       "status": "ok",
       "itemsChecked": 10,
-      "matches": 3
+      "matches": 4
     },
     {
       "sourceId": "variety",
       "publisher": "Variety",
       "url": "https://variety.com/feed/",
-      "checkedAt": "2026-12-03T07:32:13.324614+00:00",
+      "checkedAt": "2026-12-04T07:58:22.362383+00:00",
       "status": "ok",
       "itemsChecked": 10,
       "matches": 0
@@ -26,7 +26,7 @@
       "sourceId": "deadline",
       "publisher": "Deadline",
       "url": "https://deadline.com/tag/inde-navarrette/feed/",
-      "checkedAt": "2026-12-03T07:32:13.324614+00:00",
+      "checkedAt": "2026-12-04T07:58:22.362383+00:00",
       "status": "ok",
       "itemsChecked": 12,
       "matches": 2
@@ -35,7 +35,7 @@
       "sourceId": "deadline",
       "publisher": "Deadline",
       "url": "https://deadline.com/feed/",
-      "checkedAt": "2026-12-03T07:32:13.324614+00:00",
+      "checkedAt": "2026-12-04T07:58:22.362383+00:00",
       "status": "ok",
       "itemsChecked": 12,
       "matches": 0
@@ -44,7 +44,7 @@
       "sourceId": "thr",
       "publisher": "The Hollywood Reporter",
       "url": "https://www.hollywoodreporter.com/t/inde-navarrette/feed/",
-      "checkedAt": "2026-12-03T07:32:13.324614+00:00",
+      "checkedAt": "2026-12-04T07:58:22.362383+00:00",
       "status": "ok",
       "itemsChecked": 10,
       "matches": 5
@@ -53,13 +53,25 @@
       "sourceId": "thr",
       "publisher": "The Hollywood Reporter",
       "url": "https://www.hollywoodreporter.com/feed/",
-      "checkedAt": "2026-12-03T07:32:13.324614+00:00",
+      "checkedAt": "2026-12-04T07:58:22.362383+00:00",
       "status": "ok",
       "itemsChecked": 10,
       "matches": 0
     }
   ],
   "articles": [
+    {
+      "id": "feed-e2072844c3e14b",
+      "title": "25 Best Movie Performances of 2026: Robert Pattinson, Inde Navarrette and More",
+      "url": "https://variety.com/lists/best-movie-performances-2026-robert-pattinson-inde-navarrette-tom-cruise/",
+      "date": "2026-12-03",
+      "publisher": "Variety",
+      "category": "Film",
+      "sourceType": "Trade reporting",
+      "review": "feed",
+      "summary": "",
+      "discoveredAt": "2026-12-04T07:58:22.362383+00:00"
+    },
     {
       "id": "feed-6aaec0e663089a",
       "title": "Matt Damon, Inde Navarrette, Amanda Seyfried and Sylvester Stallone Make Knockout Lineup for Actors on Actors Season 25",
