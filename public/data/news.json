@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "curatedAt": "2026-09-15",
-  "lastCheckedAt": "2026-12-14T14:16:33.139405+00:00",
-  "lastSuccessfulCheckAt": "2026-12-14T14:16:33.139405+00:00",
+  "lastCheckedAt": "2026-12-15T13:59:22.105155+00:00",
+  "lastSuccessfulCheckAt": "2026-12-15T13:59:22.105155+00:00",
   "feedStatus": [
     {
       "sourceId": "variety",
       "publisher": "Variety",
       "url": "https://variety.com/tag/inde-navarrette/feed/",
-      "checkedAt": "2026-12-14T14:16:33.139405+00:00",
+      "checkedAt": "2026-12-15T13:59:22.105155+00:00",
       "status": "ok",
       "itemsChecked": 10,
       "matches": 5
@@ -17,7 +17,7 @@
       "sourceId": "variety",
       "publisher": "Variety",
       "url": "https://variety.com/feed/",
-      "checkedAt": "2026-12-14T14:16:33.139405+00:00",
+      "checkedAt": "2026-12-15T13:59:22.105155+00:00",
       "status": "ok",
       "itemsChecked": 10,
       "matches": 0
@@ -26,16 +26,16 @@
       "sourceId": "deadline",
       "publisher": "Deadline",
       "url": "https://deadline.com/tag/inde-navarrette/feed/",
-      "checkedAt": "2026-12-14T14:16:33.139405+00:00",
+      "checkedAt": "2026-12-15T13:59:22.105155+00:00",
       "status": "ok",
       "itemsChecked": 12,
-      "matches": 2
+      "matches": 1
     },
     {
       "sourceId": "deadline",
       "publisher": "Deadline",
       "url": "https://deadline.com/feed/",
-      "checkedAt": "2026-12-14T14:16:33.139405+00:00",
+      "checkedAt": "2026-12-15T13:59:22.105155+00:00",
       "status": "ok",
       "itemsChecked": 12,
       "matches": 0
@@ -44,22 +44,46 @@
       "sourceId": "thr",
       "publisher": "The Hollywood Reporter",
       "url": "https://www.hollywoodreporter.com/t/inde-navarrette/feed/",
-      "checkedAt": "2026-12-14T14:16:33.139405+00:00",
+      "checkedAt": "2026-12-15T13:59:22.105155+00:00",
       "status": "ok",
       "itemsChecked": 10,
-      "matches": 5
+      "matches": 6
     },
     {
       "sourceId": "thr",
       "publisher": "The Hollywood Reporter",
       "url": "https://www.hollywoodreporter.com/feed/",
-      "checkedAt": "2026-12-14T14:16:33.139405+00:00",
+      "checkedAt": "2026-12-15T13:59:22.105155+00:00",
       "status": "ok",
       "itemsChecked": 10,
       "matches": 0
     }
   ],
   "articles": [
+    {
+      "id": "feed-732acdc835b4a0",
+      "title": "Inde Navarrette to Star in ‘Pretend’ Movie Adaptation for Lionsgate, Directed by Paul Feig",
+      "url": "https://variety.com/2026/film/news/inde-navarrette-pretend-lionsgate-paul-feig-1236974022/",
+      "date": "2026-12-14",
+      "publisher": "Variety",
+      "category": "Film",
+      "sourceType": "Trade reporting",
+      "review": "feed",
+      "summary": "",
+      "discoveredAt": "2026-12-15T13:59:22.105155+00:00"
+    },
+    {
+      "id": "feed-ea5a89e7b294d1",
+      "title": "Inde Navarrette to Star in ‘Pretend’ Film Adaptation For Paul Feig, Lionsgate",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/inde-navarrette-paul-feig-lionsgate-pretend-film-1236776036/",
+      "date": "2026-12-14",
+      "publisher": "The Hollywood Reporter",
+      "category": "Film",
+      "sourceType": "Trade reporting",
+      "review": "feed",
+      "summary": "",
+      "discoveredAt": "2026-12-15T13:59:22.105155+00:00"
+    },
     {
       "id": "feed-3b1c7fef1b9392",
       "title": "Scream Queens Inde Navarrette and Jessica Lange Go Deep on ‘Obsession’ and What Happens After Your Breakout Role: ‘I Was Dismissed as a No-Talent Dumb Blonde’",
