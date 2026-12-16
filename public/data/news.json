@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "curatedAt": "2026-09-15",
-  "lastCheckedAt": "2026-12-15T13:59:22.105155+00:00",
-  "lastSuccessfulCheckAt": "2026-12-15T13:59:22.105155+00:00",
+  "lastCheckedAt": "2026-12-16T08:37:45.818131+00:00",
+  "lastSuccessfulCheckAt": "2026-12-16T08:37:45.818131+00:00",
   "feedStatus": [
     {
       "sourceId": "variety",
       "publisher": "Variety",
       "url": "https://variety.com/tag/inde-navarrette/feed/",
-      "checkedAt": "2026-12-15T13:59:22.105155+00:00",
+      "checkedAt": "2026-12-16T08:37:45.818131+00:00",
       "status": "ok",
       "itemsChecked": 10,
-      "matches": 5
+      "matches": 6
     },
     {
       "sourceId": "variety",
       "publisher": "Variety",
       "url": "https://variety.com/feed/",
-      "checkedAt": "2026-12-15T13:59:22.105155+00:00",
+      "checkedAt": "2026-12-16T08:37:45.818131+00:00",
       "status": "ok",
       "itemsChecked": 10,
       "matches": 0
@@ -26,7 +26,7 @@
       "sourceId": "deadline",
       "publisher": "Deadline",
       "url": "https://deadline.com/tag/inde-navarrette/feed/",
-      "checkedAt": "2026-12-15T13:59:22.105155+00:00",
+      "checkedAt": "2026-12-16T08:37:45.818131+00:00",
       "status": "ok",
       "itemsChecked": 12,
       "matches": 1
@@ -35,7 +35,7 @@
       "sourceId": "deadline",
       "publisher": "Deadline",
       "url": "https://deadline.com/feed/",
-      "checkedAt": "2026-12-15T13:59:22.105155+00:00",
+      "checkedAt": "2026-12-16T08:37:45.818131+00:00",
       "status": "ok",
       "itemsChecked": 12,
       "matches": 0
@@ -44,7 +44,7 @@
       "sourceId": "thr",
       "publisher": "The Hollywood Reporter",
       "url": "https://www.hollywoodreporter.com/t/inde-navarrette/feed/",
-      "checkedAt": "2026-12-15T13:59:22.105155+00:00",
+      "checkedAt": "2026-12-16T08:37:45.818131+00:00",
       "status": "ok",
       "itemsChecked": 10,
       "matches": 6
@@ -53,13 +53,25 @@
       "sourceId": "thr",
       "publisher": "The Hollywood Reporter",
       "url": "https://www.hollywoodreporter.com/feed/",
-      "checkedAt": "2026-12-15T13:59:22.105155+00:00",
+      "checkedAt": "2026-12-16T08:37:45.818131+00:00",
       "status": "ok",
       "itemsChecked": 10,
       "matches": 0
     }
   ],
   "articles": [
+    {
+      "id": "feed-182ac1ff76f870",
+      "title": "A Dinner With Inde Navarrette and Curry Barker: ‘Obsession’ Breakouts Talk ‘X-Men’ and the $1 Billion Ending He Got Wrong",
+      "url": "https://variety.com/2026/film/awards/inde-navarrette-curry-barker-obsession-ending-x-men-1236975381/",
+      "date": "2026-12-15",
+      "publisher": "Variety",
+      "category": "Film",
+      "sourceType": "Trade reporting",
+      "review": "feed",
+      "summary": "",
+      "discoveredAt": "2026-12-16T08:37:45.818131+00:00"
+    },
     {
       "id": "feed-732acdc835b4a0",
       "title": "Inde Navarrette to Star in ‘Pretend’ Movie Adaptation for Lionsgate, Directed by Paul Feig",
